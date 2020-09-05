@@ -1,2 +1,2 @@
 Welcome to the kuvar_sims wiki!
-Project status **in progress**.
+Project status: **in progress**.
